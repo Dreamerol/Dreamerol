@@ -428,7 +428,7 @@ width="320" height="220" style="object-fit:cover;border-radius:12px;">
 
 <h2 align="center" style="font-size:18px; line-height:1.8; font-weight:normal;">
 
-<b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • СМГ
+<b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • SMG (СМГ).
 
   <br>
 
