@@ -215,9 +215,7 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 
 # ✅ <a href="https://github.com/Dreamerol/AI-STUDIO" target="_blank">𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔 ∫ 𝗦𝗢𝗙𝗧𝗪𝗔𝗥𝗘 • 𝗔𝗜/𝗠𝗟 • 𝗗𝗔𝗧𝗔</a>
 
-# <a href="https://github.com/Dreamerol/ADDITIONAL-SWE-PROJECTS" target="_blank">𝟯𝟱+ 𝗦𝗢𝗙𝗧𝗪𝗔𝗥𝗘 𝗘𝗡𝗚𝗜𝗡𝗘𝗘𝗥𝗜𝗡𝗚 • 𝗔𝗜 & 𝗗𝗔𝗧𝗔 𝗣𝗥𝗢𝗝𝗘𝗖𝗧𝗦</a>
-
-
+# <a href="https://github.com/Dreamerol/ADDITIONAL-SWE-PROJECTS" target="_blank">𝟯𝟱+ 𝗦𝗼𝗳𝘁𝘄𝗮𝗿𝗲 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿𝗶𝗻𝗴 • 𝗔𝗜 & 𝗗𝗮𝘁𝗮 𝗣𝗿𝗼𝗷𝗲𝗰𝘁𝘀</a>
 
 </div>
 
