@@ -300,6 +300,15 @@ width="320" height="220" style="object-fit:cover;border-radius:12px;">
 
 </div>
 
+<div align="center">
+
+  <h1>
+    <a href="https://www.uni-sofia.bg" target="_blank">𝗙𝗠𝗜, 𝗦𝗼𝗳𝗶𝗮 𝗨𝗻𝗶𝘃𝗲𝗿𝘀𝗶𝘁𝘆 “𝗦𝘁. 𝗞𝗹𝗶𝗺𝗲𝗻𝘁 𝗢𝗵𝗿𝗶𝗱𝘀𝗸𝗶”</a>
+  </h1>
+
+  <h1>∫ Data → Systems</h1>
+
+</div>
 
 
 
@@ -308,12 +317,10 @@ width="320" height="220" style="object-fit:cover;border-radius:12px;">
 
 
 
-
 <div align="center">
 
 
 <h2>
-<b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • SMG (СМГ).<br><br>
 
 Applied AI Engineer with industry experience in <strong>Computer Vision and Deep Learning</strong>, developing, training, evaluating, and optimizing neural network architectures using <strong>PyTorch</strong>. Hands-on experience with CNNs, RNNs, object detection, optical flow, image denoising, and depth estimation across diverse datasets and embedded AI platforms. Strong foundations in mathematics, algorithms, statistical modeling, and data science.<br><br>
 
