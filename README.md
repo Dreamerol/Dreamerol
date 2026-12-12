@@ -329,8 +329,7 @@ width="320" height="220" style="object-fit:cover;border-radius:12px;">
 
 
 <h2>
-<b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • SMG (СМГ).<br>
-<a href="https://gitscore.mateusz-szostak1.workers.dev/?u=Dreamerol">GitScore GitHub Leaderboard — Globally #2 (S+, 930/1000, Dec 2026)</a> · <a href="https://www.linkedin.com/feed/update/urn:li:activity:7476645990087774208/">Paysafe Academic Scholarship Recipient (2026)</a> · FMI Math Competition Laureate — Exam-free Admission (2024)<br><br>
+<b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • SMG (СМГ).<br><br>
 
 Applied AI Engineer with industry experience in <strong>Computer Vision and Deep Learning</strong>, developing, training, evaluating, and optimizing neural network architectures using <strong>PyTorch</strong>. Hands-on experience with CNNs, RNNs, object detection, optical flow, image denoising, and depth estimation across diverse datasets and embedded AI platforms. Strong foundations in mathematics, algorithms, statistical modeling, and data science.<br><br>
 
