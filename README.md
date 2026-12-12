@@ -290,16 +290,13 @@ width="320" height="220" style="object-fit:cover;border-radius:12px;">
 
 
 
----
-
-
 
 
 <br>
 <br>
 <br>
 <br>
-
+<br>
 
 
 
@@ -309,7 +306,6 @@ width="320" height="220" style="object-fit:cover;border-radius:12px;">
 # ✅ <a href="https://github.com/Dreamerol/AI-STUDIO" target="_blank">𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔 ∫ 𝗦𝗢𝗙𝗧𝗪𝗔𝗥𝗘 • 𝗔𝗜/𝗠𝗟 • 𝗗𝗔𝗧𝗔</a>
 
 </div>
-
 
 
 
