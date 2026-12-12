@@ -578,17 +578,8 @@ Working with <strong>Python, SQL, Java, and Clojure</strong> to build <strong>da
 
 
 
-<h2 align="center">⭐ Explore repos & star what you find interesting.</h2>
 
-
-
-
-
-
-
-
-
-
+<h2 align="center">⭐ Explore repos & star what you find interesting</h2>
 
 
 
@@ -598,8 +589,7 @@ Working with <strong>Python, SQL, Java, and Clojure</strong> to build <strong>da
 <p style="font-size:10px; line-height:1.6; letter-spacing:0.2px;">
 
 
-
-Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМГ) • Sofia • AI Engineer • Software Engineer • Applied Machine Learning • Deep Learning • Neural Networks • Model Optimization • Computer Vision • Image Processing • OpenCV • Object Detection • Data Science • LLMs • Python • C++ • Java • SQL • PyTorch • TensorFlow • Scikit-learn • Pandas • NumPy • ETL • Data Modeling • Data Systems & APIs • MLOps • Git • GitHub: Dreamerol • github.com/Dreamerol
+Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМГ) • Sofia • AI Engineer • Software Engineer • Applied AI • Applied Machine Learning • Deep Learning • Neural Networks • Model Optimization • Computer Vision • Image Processing • OpenCV • Object Detection • Data Science • LLMs • RAG • NLP • Information Retrieval • Vector Embeddings • Semantic Search • Python • C++ • Java • SQL • PyTorch • TensorFlow • Scikit-learn • Pandas • NumPy • ETL • Data Modeling • Data Systems & APIs • MLOps • Git • GitHub: Dreamerol • github.com/Dreamerol
 </p>
 
 <p style="font-size:10px; opacity:0.7;">
@@ -612,6 +602,7 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 </p>
 
 </div>
+
 
 
 
