@@ -561,7 +561,7 @@ Working with <strong>Python, SQL, Java, and Clojure</strong> to build <strong>da
 
 
 
-<h2 align="center">⭐ Explore repositories & star favorites</h2>
+<h2 align="center">⭐ Explore repos & star favorites</h2>
 
 
 <div align="center">
