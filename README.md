@@ -166,7 +166,12 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
+
+
+
 <br>
+
+
 
 
 
@@ -185,7 +190,7 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 <img src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/ZZZZZZZZZNNNNN777.jpg"
 width="320" height="220" style="object-fit:cover;border-radius:12px;">
 </a>
-<br><span style="font-size:24px; font-weight:800;">𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗞𝗦</span>
+<br><span style="font-size:24px; font-weight:800;">𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗞𝗦</span><br><span style="font-size:15px; font-weight:600; opacity:0.75;">TensorFlow · Neural Networks</span>
 </td>
 
 <td align="center" width="360" style="padding:10px;">
@@ -193,7 +198,7 @@ width="320" height="220" style="object-fit:cover;border-radius:12px;">
 <img src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/!!!_Numericalanalysis.jpg"
 width="320" height="220" style="object-fit:cover;border-radius:12px;">
 </a>
-<br><span style="font-size:24px; font-weight:800;">𝗡𝗨𝗠𝗘𝗥𝗜𝗖𝗔𝗟 𝗔𝗡𝗔𝗟𝗬𝗦𝗜𝗦</span>
+<br><span style="font-size:24px; font-weight:800;">𝗡𝗨𝗠𝗘𝗥𝗜𝗖𝗔𝗟 𝗔𝗡𝗔𝗟𝗬𝗦𝗜𝗦</span><br><span style="font-size:15px; font-weight:600; opacity:0.75;">Numerical Methods · Interpolation</span>
 </td>
 
 <td align="center" width="360" style="padding:10px;">
@@ -201,7 +206,7 @@ width="320" height="220" style="object-fit:cover;border-radius:12px;">
 <img src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/ZZZZZZZZZZZZPROFIT7777.jpg"
 width="320" height="220" style="object-fit:cover;border-radius:12px;">
 </a>
-<br><span style="font-size:24px; font-weight:800;">𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥</span>
+<br><span style="font-size:24px; font-weight:800;">𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥</span><br><span style="font-size:15px; font-weight:600; opacity:0.75;">Machine Learning · Data Analysis</span>
 </td>
 
 </tr>
@@ -221,7 +226,7 @@ width="320" height="220" style="object-fit:cover;border-radius:12px;">
 <img src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/MATH4.JPG"
 width="320" height="220" style="object-fit:cover;border-radius:12px;">
 </a>
-<br><span style="font-size:24px; font-weight:800;">𝗣𝗢𝗟𝗬𝗡𝗢𝗠𝗜𝗔𝗟 𝗖𝗔𝗟𝗖𝗨𝗟𝗔𝗧𝗢𝗥</span>
+<br><span style="font-size:24px; font-weight:800;">𝗣𝗢𝗟𝗬𝗡𝗢𝗠𝗜𝗔𝗟 𝗖𝗔𝗟𝗖𝗨𝗟𝗔𝗧𝗢𝗥</span><br><span style="font-size:15px; font-weight:600; opacity:0.75;">C++ · Algorithms</span>
 </td>
 
 <td align="center" width="360" style="padding:10px;">
@@ -229,7 +234,7 @@ width="320" height="220" style="object-fit:cover;border-radius:12px;">
 <img src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/ZBOOKS.jpg"
 width="320" height="220" style="object-fit:cover;border-radius:12px;">
 </a>
-<br><span style="font-size:24px; font-weight:800;">𝗗𝗝𝗔𝗡𝗚𝗢 𝗖𝗔𝗧𝗔𝗟𝗢𝗚</span>
+<br><span style="font-size:24px; font-weight:800;">𝗗𝗝𝗔𝗡𝗚𝗢 𝗖𝗔𝗧𝗔𝗟𝗢𝗚</span><br><span style="font-size:15px; font-weight:600; opacity:0.75;">Python · Django · ORM · CRUD</span>
 </td>
 
 <td align="center" width="360" style="padding:10px;">
@@ -237,7 +242,7 @@ width="320" height="220" style="object-fit:cover;border-radius:12px;">
 <img src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/math777.jpg"
 width="320" height="220" style="object-fit:cover;border-radius:12px;">
 </a>
-<br><span style="font-size:24px; font-weight:800;">𝗣𝗛𝗬𝗦𝗜𝗖𝗦 𝗦𝗜𝗠𝗨𝗟𝗔𝗧𝗜𝗢𝗡</span>
+<br><span style="font-size:24px; font-weight:800;">𝗣𝗛𝗬𝗦𝗜𝗖𝗦 𝗦𝗜𝗠𝗨𝗟𝗔𝗧𝗜𝗢𝗡</span><br><span style="font-size:15px; font-weight:600; opacity:0.75;">Numerical Modeling · Simulation</span>
 </td>
 
 </tr>
@@ -257,7 +262,7 @@ width="320" height="220" style="object-fit:cover;border-radius:12px;">
 <img src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/ZZZSQL777.JPG"
 width="320" height="220" style="object-fit:cover;border-radius:12px;">
 </a>
-<br><span style="font-size:24px; font-weight:800;">𝗗𝗘𝗟𝗜𝗩𝗘𝗥𝗬 𝗦𝗤𝗟 𝗦𝗬𝗦𝗧𝗘𝗠</span>
+<br><span style="font-size:24px; font-weight:800;">𝗗𝗘𝗟𝗜𝗩𝗘𝗥𝗬 𝗦𝗤𝗟 𝗦𝗬𝗦𝗧𝗘𝗠</span><br><span style="font-size:15px; font-weight:600; opacity:0.75;">SQL · Databases · Data Analysis</span>
 </td>
 
 <td align="center" width="360" style="padding:10px;">
@@ -265,7 +270,7 @@ width="320" height="220" style="object-fit:cover;border-radius:12px;">
 <img src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/PLACEBO777.JPG"
 width="320" height="220" style="object-fit:cover;border-radius:12px;">
 </a>
-<br><span style="font-size:24px; font-weight:800;">𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧</span>
+<br><span style="font-size:24px; font-weight:800;">𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧</span><br><span style="font-size:15px; font-weight:600; opacity:0.75;">Machine Learning · Statistics · EDA</span>
 </td>
 
 <td align="center" width="360" style="padding:10px;">
@@ -273,7 +278,7 @@ width="320" height="220" style="object-fit:cover;border-radius:12px;">
 <img src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/ZZZZZEDU33.JPG"
 width="320" height="220" style="object-fit:cover;border-radius:12px;">
 </a>
-<br><span style="font-size:24px; font-weight:800;">𝗟𝗠𝗦 𝗣𝗟𝗔𝗧𝗙𝗢𝗥𝗠</span>
+<br><span style="font-size:24px; font-weight:800;">𝗟𝗠𝗦 𝗣𝗟𝗔𝗧𝗙𝗢𝗥𝗠</span><br><span style="font-size:15px; font-weight:600; opacity:0.75;">C++ · OOP · Data Structures</span>
 </td>
 
 </tr>
@@ -281,6 +286,9 @@ width="320" height="220" style="object-fit:cover;border-radius:12px;">
 </table>
 
 </div>
+
+
+
 
 
 
