@@ -623,10 +623,50 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
+
 <br><br><br>
 
 
 
+
+
+
+<h1 align="center">
+  🌙 <a href="https://github.com/Dreamerol/DREAMEROL-SYNC"
+ aria-label="Dreamerol Sync project - Mihaela Koseva">
+    <b>𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖</b>
+  </a>
+</h1>
+
+<h2 align="center">
+  <span>GitHub Automation App · Fork Sync · GitHub API</span>
+</h2>
+
+
+
+
+
+<br>
+
+
+
+<div align="center">
+
+<a href="https://github.com/Dreamerol/DREAMEROL-SYNC" aria-label="Dreamerol Sync project - Mihaela Koseva">
+  <img
+    src="https://raw.githubusercontent.com/Dreamerol/PORTFOLIO/e8c3fae94aa4a701ce95efb2e15f4355ec90c33a/DREAMEROL-SYNC-Mihaela%20Koseva.jpg"
+    width="100%" alt=""
+   decoding="async" />
+</a>
+
+</div>
+
+
+
+
+
+
+<br><br><br>
 
 
 
