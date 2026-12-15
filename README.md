@@ -654,7 +654,7 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 <a href="https://github.com/Dreamerol/DREAMEROL-SYNC" aria-label="Dreamerol Sync project - Mihaela Koseva">
   <img
-    src="https://raw.githubusercontent.com/Dreamerol/PORTFOLIO/e8c3fae94aa4a701ce95efb2e15f4355ec90c33a/DREAMEROL-SYNC-Mihaela%20Koseva.jpg"
+    src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/Mihaela%20Koseva-Dreamerol%20Sync-AI.jpg"
     width="100%" alt=""
    decoding="async" />
 </a>
