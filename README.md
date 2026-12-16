@@ -394,7 +394,8 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 
 <h2 align="center" style="font-size:18px; line-height:1.8; font-weight:normal;">
 
-<b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • СМГ (SMG) • Building systems where <strong>data becomes structure, and structure becomes insight.</strong>A background in <strong>Mathematics, Algorithms, and Software Engineering</strong>, with a focus on turning theory into practical, scalable systems.
+<b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • СМГ<br>
+Building systems where <strong>data becomes structure, and structure becomes insight.</strong>A background in <strong>Mathematics, Algorithms, and Software Engineering</strong>, with a focus on turning theory into practical, scalable systems.
 
 </h2>
 
