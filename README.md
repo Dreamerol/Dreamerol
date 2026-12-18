@@ -555,7 +555,6 @@ Working with <strong>Python, SQL, Java, and Clojure</strong> to build <strong>da
 
 <h2 align="center">⭐ Explore repos & star favorites</h2>
 
-
 <div align="center">
 
 <p style="font-size:7px; line-height:1.2; letter-spacing:0.1px;">
