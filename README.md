@@ -1,6 +1,20 @@
 
 
 
+<div align="center">
+
+<a href="https://dreamerol.github.io/MIHAELA-KOSEVA-AI">
+  <img 
+    src="https://raw.githubusercontent.com/Dreamerol/PORTFOLIO/13ec9b2cfce677ef1a75a70fb943a9bcbe21012e/MIHAELA%20KOSEVA-GITHUB.jpg"
+    width="100%" decoding="async" fetchpriority="high" alt="" />
+</a>
+
+</div>
+
+
+
+
+
 
 
 
