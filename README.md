@@ -508,6 +508,50 @@ Working with <strong>Python, SQL, Java, and Clojure</strong> to build <strong>da
 
 
 
+<!-- GITHUB CONTRIBUTION ACTIVITY -->
+
+<div align="center">
+
+  <h1 align="center">
+    🟩 <a href="https://github.com/Dreamerol"
+      title="Mihaela Koseva (Михаела Косева) • GitHub Activity 2026">
+      𝗚𝗜𝗧𝗛𝗨𝗕 𝗔𝗖𝗧𝗜𝗩𝗜𝗧𝗬 • 𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔
+    </a>
+  </h1>
+
+  <h1 align="center">
+    ✨ <a href="https://github.com/Dreamerol"
+      title="Mihaela Koseva (Михаела Косева) • 17K+ GitHub Contributions • Dreamerol">
+      𝟭𝟳𝗞+ 𝗚𝗜𝗧𝗛𝗨𝗕 𝗖𝗢𝗡𝗧𝗥𝗜𝗕𝗨𝗧𝗜𝗢𝗡𝗦 • 𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟
+    </a>
+  </h1>
+
+</div>
+
+<br><br>
+
+<div align="center">
+  <a href="https://github.com/Dreamerol">
+    <img
+      src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/Mihaela-Koseva-Github.jpg"
+      alt="GitHub contribution activity of Mihaela Koseva (Михаела Косева), Dreamerol"
+      title="Mihaela Koseva • GitHub Contributions"
+      width="100%"
+      loading="lazy"
+      decoding="async"
+    >
+  </a>
+</div>
+
+<!-- END GITHUB CONTRIBUTION ACTIVITY -->
+
+
+
+
+<br><br>
+
+
+
 
 <div align="center">
 
