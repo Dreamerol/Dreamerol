@@ -502,7 +502,7 @@ Working with <strong>Python, SQL, Java, and Clojure</strong> to build <strong>da
 
 
 
-<br><br><br><br>
+<br><br><br>
 
 
 
@@ -528,7 +528,13 @@ Working with <strong>Python, SQL, Java, and Clojure</strong> to build <strong>da
 
 </div>
 
-<br><br>
+
+
+
+<br><br><br>
+
+
+
 
 <div align="center">
   <a href="https://github.com/Dreamerol/ALLSTATS">
@@ -544,6 +550,7 @@ Working with <strong>Python, SQL, Java, and Clojure</strong> to build <strong>da
 </div>
 
 <!-- END GITHUB CONTRIBUTION ACTIVITY -->
+
 
 
 
