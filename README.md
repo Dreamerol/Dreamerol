@@ -519,12 +519,12 @@ Working with <strong>Python, SQL, Java, and Clojure</strong> to build <strong>da
     </a>
   </h1>
 
-  <h2 align="center">
+  <h1 align="center">
     ✨ <a href="https://github.com/Dreamerol/ALLSTATS"
       title="Mihaela Koseva (Михаела Косева) • 17K+ GitHub Contributions • Dreamerol">
-      𝟭𝟳𝗞+ 𝗚𝗜𝗧𝗛𝗨𝗕 𝗖𝗢𝗡𝗧𝗥𝗜𝗕𝗨𝗧𝗜𝗢𝗡𝗦 • 𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟
+     𝟭𝟳𝗞+ 𝗚𝗶𝘁𝗵𝘂𝗯 𝗰𝗼𝗻𝘁𝗿𝗶𝗯𝘂𝘁𝗶𝗼𝗻𝘀 • 𝗗𝗿𝗲𝗮𝗺𝗲𝗿𝗼𝗹
     </a>
-  </h2>
+  </h1>
 
 </div>
 
